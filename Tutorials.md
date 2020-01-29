@@ -2,24 +2,24 @@ In this section, you can find some nifty tricks.  Only the audio is almost entir
 
 # **Contents:**
 
-Miscellaneous...
-How to edit...
-How to add a new...
+1. Miscellaneous...
+2. How to edit...
+3. How to add a new...
 
 # **Miscellaneous...**
 
-Tips and tricks
-Useful unused data
+1. Tips and tricks
+2. Useful unused data
 
 # **How to Edit...**
 
-Music
-Waves
-Drums
-SFX
+1. Music
+2. Waves
+3. Drums
+4. SFX
 
 # **How to add a new...**
 
-Song
-SFX
-Cry
+1. Song
+2. SFX
+3. Cry
