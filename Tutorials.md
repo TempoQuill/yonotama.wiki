@@ -10,6 +10,7 @@ In this section, you can find some nifty tricks.  Only the audio is almost entir
 
 1. Tips and tricks
 2. Useful unused data
+3. Optimizing song data
 
 # **How to Edit...**
 
