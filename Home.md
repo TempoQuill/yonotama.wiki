@@ -1,3 +1,3 @@
 Welcome to the yonotama wiki!
 
-Tutorials
+[Tutorials](https://github.com/TempoQuill/yonotama/wiki/Tutorials)
